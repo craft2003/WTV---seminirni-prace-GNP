@@ -1,0 +1,352 @@
+/* Základní barvy a písmo pro obě stránky. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141d2e, #0b0f1b);
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    padding-top: 16px;
+}
+
+.navigation a {
+    padding-bottom: 5px;
+    border-bottom: 1px solid transparent;
+    color: #94a3b8;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.navigation a:hover,
+.navigation .active {
+    border-bottom-color: #ffc107;
+    color: #ffc107;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid #ffc107;
+    outline-offset: 4px;
+}
+
+h1 {
+    margin: 20px 0 36px;
+    color: #f2cf50;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 52px;
+    letter-spacing: 5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Domovská stránka s hádáním postavy. */
+.game-page {
+    max-width: 832px;
+    margin: 0 auto;
+    padding-bottom: 96px;
+}
+
+.guess-form {
+    display: flex;
+    width: 460px;
+    max-width: 100%;
+    height: 44px;
+    margin: 0 auto;
+}
+
+.guess-form input {
+    min-width: 0;
+    flex: 1;
+    padding: 0 19px;
+    border: 1px solid #24334d;
+    border-radius: 6px 0 0 6px;
+    background: #151f31;
+    color: #f1f5f9;
+    font: inherit;
+    font-size: 15px;
+}
+
+.guess-form input::placeholder {
+    color: #64748b;
+}
+
+.guess-form button {
+    display: grid;
+    place-items: center;
+    width: 69px;
+    border: 0;
+    border-radius: 0 6px 6px 0;
+    background: #22304a;
+    color: #ffc107;
+    cursor: not-allowed;
+}
+
+.legend {
+    position: relative;
+    width: 410px;
+    max-width: 100%;
+    margin: 38px auto 30px;
+    padding: 15px 20px;
+    border: 1px solid #ffc107;
+    border-radius: 7px;
+    background: #151f31;
+    text-align: center;
+}
+
+.legend h2 {
+    margin: 0 0 15px;
+    font-size: 14px;
+}
+
+.close-legend {
+    position: absolute;
+    top: -9px;
+    right: -9px;
+    width: 19px;
+    height: 19px;
+    padding: 0;
+    border: 1px solid #ffc107;
+    background: #b91c1c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.legend-items {
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+    font-weight: bold;
+}
+
+.legend-items > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.color-box {
+    display: block;
+    width: 32px;
+    height: 32px;
+    border-radius: 2px;
+}
+
+.correct {
+    background: #1cc55e;
+}
+
+.partial {
+    background: #f97316;
+}
+
+.incorrect {
+    background: #dc2027;
+}
+
+.arrow {
+    color: #8b211b;
+    font-size: 32px;
+    line-height: 30px;
+}
+
+/* Na úzké obrazovce lze tabulky posouvat do strany. */
+.table-scroll {
+    overflow-x: auto;
+}
+
+.guess-table {
+    width: 100%;
+    min-width: 760px;
+    border-spacing: 6px;
+    table-layout: fixed;
+}
+
+.guess-table th {
+    height: 22px;
+    padding: 0 0 6px;
+    color: #94a3b8;
+    font-size: 11px;
+    letter-spacing: 0.4px;
+}
+
+.guess-table td {
+    height: 97px;
+    border: 1px solid #24334d;
+    border-radius: 2px;
+    background: #151f31;
+}
+
+.statistics {
+    width: 538px;
+    max-width: 100%;
+    margin: 52px auto 0;
+    padding: 26px;
+    border: 1px solid #24334d;
+    border-radius: 10px;
+    background: #151f31;
+    text-align: center;
+}
+
+.statistics h2 {
+    margin: 0 0 20px;
+    color: #ffc107;
+    font-size: 18px;
+}
+
+.statistics-values {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 21px;
+    border-bottom: 1px solid #24334d;
+}
+
+.statistics-values strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 26px;
+}
+
+.statistics-values span {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.statistics h3 {
+    margin: 27px 0;
+    font-size: 12px;
+}
+
+.distribution {
+    margin-bottom: 13px;
+}
+
+.distribution-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.distribution-row > span {
+    width: 16px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.distribution-track {
+    flex: 1;
+    height: 15px;
+    border-radius: 3px;
+    background: #1e293b;
+}
+
+/* Katalog postav. */
+.catalog-page {
+    max-width: 922px;
+    margin: 0 auto;
+    padding-bottom: 80px;
+}
+
+.catalog-page h1 {
+    margin: 20px 0 7px;
+    font-size: 40px;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    margin: 0 0 39px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+.catalog-frame {
+    border: 1px solid #24334d;
+    border-radius: 10px;
+}
+
+.catalog-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.catalog-table th {
+    height: 42px;
+    padding: 12px;
+    border-bottom: 1px solid #24334d;
+    background: #0b101c;
+    color: #ffc107;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+}
+
+.catalog-table td {
+    height: 43px;
+    padding: 12px;
+    border-bottom: 1px solid #1e293b;
+    background: #151f31;
+}
+
+.catalog-table tr:nth-child(even) td {
+    background: #121b2b;
+}
+
+.catalog-table tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Jednoduché úpravy rozměrů pro mobil. */
+@media (max-width: 960px) {
+    .game-page,
+    .catalog-page {
+        margin-right: 18px;
+        margin-left: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    h1,
+    .catalog-page h1 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .legend {
+        width: 95%;
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .legend-items {
+        gap: 12px;
+        font-size: 10px;
+    }
+
+    .statistics {
+        padding: 22px 14px;
+    }
+
+    .statistics-values {
+        flex-wrap: wrap;
+        gap: 20px 0;
+    }
+
+    .statistics-values > div {
+        width: 50%;
+    }
+}

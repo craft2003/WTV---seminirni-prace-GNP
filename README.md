@@ -7,6 +7,47 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## Stránky projektu
+
+Projekt zatím obsahuje pouze vzhled dvou stránek bez databáze a herní logiky:
+
+- `/` – hádání postavy, prázdná tabulka pokusů, legenda a nevyplněné statistiky.
+- `/katalog` – prázdný katalog postav připravený pro pozdější data.
+
+### Kde co upravit
+
+- `routes/web.php` propojuje adresy se stránkami.
+- `resources/views/layout.blade.php` obsahuje společnou HTML hlavičku a navigaci.
+- `resources/views/welcome.blade.php` obsahuje stránku s hádáním.
+- `resources/views/catalog.blade.php` obsahuje katalog.
+- `public/style.css` obsahuje obyčejné CSS pro obě stránky.
+
+Šablony používají jen základní Blade příkazy: `@extends` vybere společné rozložení,
+`@section` vyplní jeho část a `@yield` ji zobrazí. Prázdné řádky jsou zatím napsané
+ručně. Později je nahradíme výpisem z databáze. Jediný JavaScript zavírá legendu.
+
+### Spuštění
+
+Je potřeba PHP 8.2 nebo novější a Composer. V terminálu v této složce spusť:
+
+```sh
+composer install
+```
+
+Pokud ještě nemáš `.env`, zkopíruj `.env.example` jako `.env`. Potom spusť:
+
+```sh
+php artisan key:generate
+php artisan serve
+```
+
+Otevři adresu vypsanou v terminálu, obvykle `http://127.0.0.1:8000`.
+Pro tento vzhled není potřeba Node.js, Vite ani databáze. V `.env` mají být hodnoty
+`SESSION_DRIVER=file` a `CACHE_STORE=file`, stejně jako v upraveném `.env.example`.
+Není potřeba spouštět migrace. Tlačítko pro odeslání tipu je zatím vypnuté.
+
+---
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
