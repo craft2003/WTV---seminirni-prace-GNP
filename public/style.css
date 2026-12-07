@@ -90,7 +90,7 @@ h1 {
     border-radius: 0 6px 6px 0;
     background: #22304a;
     color: #ffc107;
-    cursor: not-allowed;
+    cursor: pointer;
 }
 
 .legend {
@@ -103,25 +103,6 @@ h1 {
     border-radius: 7px;
     background: #151f31;
     text-align: center;
-}
-
-.legend h2 {
-    margin: 0 0 15px;
-    font-size: 14px;
-}
-
-.close-legend {
-    position: absolute;
-    top: -9px;
-    right: -9px;
-    width: 19px;
-    height: 19px;
-    padding: 0;
-    border: 1px solid #ffc107;
-    background: #b91c1c;
-    color: white;
-    font-weight: bold;
-    cursor: pointer;
 }
 
 .legend-items {
@@ -188,6 +169,49 @@ h1 {
     border: 1px solid #24334d;
     border-radius: 2px;
     background: #151f31;
+    padding: 6px;
+    text-align: center;
+}
+
+.guess-table td.correct { background: #14532d; }
+.guess-table td.partial { background: #9a3412; }
+.guess-table td.incorrect { background: #991b1b; }
+
+.guess-table img {
+    display: block;
+    margin: 0 auto 5px;
+    border-radius: 4px;
+}
+
+.screen-reader-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.game-message,
+.round-form {
+    text-align: center;
+}
+
+.game-message {
+    font-size: 15px;
+}
+
+.guess-error {
+    color: #fca5a5;
+}
+
+.game-button {
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 6px;
+    background: #ffc107;
+    color: #111827;
+    font-weight: bold;
+    cursor: pointer;
 }
 
 .statistics {
@@ -253,6 +277,135 @@ h1 {
     border-radius: 3px;
     background: #1e293b;
 }
+
+.distribution-fill {
+    height: 100%;
+    border-radius: 3px;
+    background: #ffc107;
+}
+
+.distribution-row > strong {
+    min-width: 20px;
+}
+
+.roster {
+    margin: 52px auto 0;
+}
+
+.roster h2 {
+    color: #ffc107;
+    font-size: 24px;
+    text-align: center;
+}
+
+.roster-filters {
+    margin-bottom: 20px;
+    padding: 14px;
+    border: 1px solid #24334d;
+    border-radius: 6px;
+    background: #151f31;
+}
+
+.filter-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+    gap: 7px;
+}
+
+.filter-fields select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin-top: 5px;
+    padding: 7px 4px;
+    border: 1px solid #24334d;
+    border-radius: 4px;
+    background: #22304a;
+    color: inherit;
+    font: inherit;
+}
+
+.filter-fields select:focus-visible {
+    outline: 2px solid #ffc107;
+}
+
+.filter-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.champion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(103px, 1fr));
+    gap: 10px;
+}
+
+.champion-card {
+    display: block;
+    padding: 12px 5px;
+    border: 1px solid #24334d;
+    border-radius: 6px;
+    background: #151f31;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+}
+
+.champion-card:hover {
+    border-color: #ffc107;
+    color: #ffc107;
+}
+
+.champion-card img {
+    display: block;
+    margin: 0 auto 8px;
+    border-radius: 4px;
+}
+
+.text-link {
+    color: #ffc107;
+}
+
+.champion-detail {
+    max-width: 600px;
+    margin: 28px auto;
+    padding: 0 18px 40px;
+}
+
+.detail-body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.detail-portrait {
+    width: 160px;
+    max-width: 100%;
+    border: 1px solid #24334d;
+    border-radius: 8px;
+}
+
+.champion-facts {
+    flex: 1;
+    min-width: 220px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.champion-facts div {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 8px;
+    padding: 7px 0;
+    border-bottom: 1px solid #24334d;
+}
+
+.champion-facts dt { color: #a7b6ce; }
+.champion-facts dd { margin: 0; }
 
 /* Katalog postav. */
 .catalog-page {

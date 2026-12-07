@@ -8,8 +8,8 @@
 </head>
 <body>
     <nav class="navigation" aria-label="Hlavní navigace">
-        <a href="{{ url('/') }}" @yield('home-link')>Domů</a>
-        <a href="{{ url('/katalog') }}" @yield('catalog-link')>Katalog postav</a>
+        <a href="{{ route('home') }}" @yield('home-link')>Domů</a>
+        <a href="{{ route('catalog') }}" @yield('catalog-link')>Katalog postav</a>
     </nav>
 
     <main>
